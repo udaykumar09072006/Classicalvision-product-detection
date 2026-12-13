@@ -1,0 +1,6 @@
+{
+  "name": "ClassicalVision",
+  "description": "Training-free factory product detection using classical computer vision (HSV segmentation, morphology, contour geometry, watershed separation, and rule-based classification).",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": []
+}
